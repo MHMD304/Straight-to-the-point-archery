@@ -120,7 +120,7 @@ Archery/
 ![Our Classes](images/screenshots/ClassesAndPrivateLessons.png)
 
 #### Programs & Events
-![Programs & Events](images/screenshots/programs-events.png)
+![Programs & Events](images/screenshots/program-events.png)
 
 #### Instructors
 ![Instructors](images/screenshots/instructors.png)
